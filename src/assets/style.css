@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at 20% 50%, #1a1a2e, #0f0f1a);
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* Стилизованный скролл */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1e1e2e;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 10px;
+}
+
+/* Navbar — стеклянный эффект */
+.navbar {
+    background: rgba(15, 15, 26, 0.8) !important;
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 0;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #fff, #a8b2ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent !important;
+}
+.nav-link {
+    font-weight: 500;
+    margin: 0 5px;
+    padding: 8px 16px !important;
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Glass-карточки */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 28px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+.glass-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(102, 126, 234, 0.5);
+    box-shadow: 0 30px 50px -15px rgba(102, 126, 234, 0.3);
+}
+
+/* Статистические карточки с неоном */
+.stat-card {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.2), rgba(118, 75, 162, 0.2));
+    backdrop-filter: blur(12px);
+    border-radius: 24px;
+    padding: 1.8rem;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+    border-color: #667eea;
+    box-shadow: 0 0 25px rgba(102, 126, 234, 0.4);
+}
+.stat-card i {
+    font-size: 2.5rem;
+    background: linear-gradient(135deg, #fff, #c4b5fd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 1rem;
+}
+.stat-card .number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    background: linear-gradient(135deg, #fff, #e0d5ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.stat-card .label {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Карточка услуги */
+.service-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: all 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #667eea;
+    box-shadow: 0 15px 35px -10px rgba(102, 126, 234, 0.3);
+}
+.service-card .card-body {
+    padding: 1.5rem;
+}
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+.service-icon i {
+    font-size: 28px;
+    color: white;
+}
+.service-price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #f0f0ff, #c4b5fd);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.btn-add {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 40px;
+    padding: 10px 24px;
+    color: white;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn-add:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.5);
+}
+
+/* Современные таблицы */
+.modern-table {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.modern-table thead {
+    background: rgba(0, 0, 0, 0.4);
+}
+.modern-table thead th {
+    padding: 1rem;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: #c4b5fd;
+}
+.modern-table tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.2s;
+}
+.modern-table tbody tr:hover {
+    background: rgba(102, 126, 234, 0.1);
+}
+.modern-table td {
+    padding: 0.8rem 1rem;
+    vertical-align: middle;
+}
+
+/* Бейджи статусов */
+.badge-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 40px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+.badge-status.accepted {
+    background: rgba(249, 199, 79, 0.2);
+    color: #f9c74f;
+    border: 1px solid rgba(249, 199, 79, 0.3);
+}
+.badge-status.work {
+    background: rgba(79, 154, 249, 0.2);
+    color: #4f9af9;
+    border: 1px solid rgba(79, 154, 249, 0.3);
+}
+.badge-status.done {
+    background: rgba(6, 214, 160, 0.2);
+    color: #06d6a0;
+    border: 1px solid rgba(6, 214, 160, 0.3);
+}
+.badge-status.cancelled {
+    background: rgba(249, 65, 68, 0.2);
+    color: #f94144;
+    border: 1px solid rgba(249, 65, 68, 0.3);
+}
+
+/* Кнопки */
+.btn-gradient {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 40px;
+    padding: 10px 24px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.5);
+}
+.btn-outline-glass {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 40px;
+    padding: 8px 20px;
+    color: white;
+    transition: all 0.3s;
+}
+.btn-outline-glass:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #667eea;
+}
+
+/* Формы с Glass-эффектом */
+.glass-input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 12px 16px;
+    color: white;
+    transition: all 0.3s;
+}
+.glass-input:focus {
+    outline: none;
+    border-color: #667eea;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 15px rgba(102, 126, 234, 0.3);
+}
+.glass-input::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Анимированный фон */
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+.animated-bg .circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(102, 126, 234, 0.3), transparent 70%);
+    filter: blur(60px);
+    animation: float 20s infinite;
+}
+.animated-bg .circle:nth-child(1) {
+    width: 400px;
+    height: 400px;
+    top: -100px;
+    left: -100px;
+    animation-delay: 0s;
+}
+.animated-bg .circle:nth-child(2) {
+    width: 500px;
+    height: 500px;
+    bottom: -150px;
+    right: -100px;
+    animation-delay: 5s;
+}
+.animated-bg .circle:nth-child(3) {
+    width: 300px;
+    height: 300px;
+    top: 50%;
+    left: 50%;
+    animation-delay: 10s;
+}
+@keyframes float {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(50px, 30px) scale(1.1); }
+}
+
+/* Анимация появления */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Карточка входа */
+.auth-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border-radius: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+}
+.auth-card .card-header {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 1.8rem;
+    text-align: center;
+}
+.auth-card .card-header i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+.auth-card .card-body {
+    padding: 2rem;
+}
+
+/* Кнопки действий */
+.btn-edit {
+    background: rgba(249, 199, 79, 0.2);
+    border: 1px solid rgba(249, 199, 79, 0.3);
+    color: #f9c74f;
+    border-radius: 40px;
+    padding: 5px 12px;
+    transition: all 0.2s;
+}
+.btn-edit:hover {
+    background: rgba(249, 199, 79, 0.4);
+}
+.btn-delete {
+    background: rgba(249, 65, 68, 0.2);
+    border: 1px solid rgba(249, 65, 68, 0.3);
+    color: #f94144;
+    border-radius: 40px;
+    padding: 5px 12px;
+    transition: all 0.2s;
+}
+.btn-delete:hover {
+    background: rgba(249, 65, 68, 0.4);
+}
+
+/* Футер */
+.footer {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    color: rgba(255, 255, 255, 0.6);
+    padding: 1.5rem;
+    text-align: center;
+    margin-top: 3rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
